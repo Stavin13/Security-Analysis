@@ -1,3 +1,5 @@
+> this is where my AI-security path started (college, 2023-24): threat-intelligence automation. it led to my security research work — published advisory + coordinated disclosures (pinned).
+
 Security Analysis Project 🛡️
 
 A sophisticated real-time security analysis tool that leverages Twitter data to detect potential security threats, analyze sentiment, and identify fake news using advanced machine learning techniques.
